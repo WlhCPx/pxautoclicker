@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PxAutoClicker Professional Edition : autoclick, macros et automatisation locale pour Windows.">
+  <title>PxAutoClicker — Professional Edition</title>
+  <meta name="theme-color" content="#111114">
+  <link rel="icon" href="assets/favicon.ico"><link rel="stylesheet" href="style.css">
+  <script src="release-config.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
+  <header class="topbar"><div class="wrap nav">
+    <a class="brand" href="#main" aria-label="PxAutoClicker"><img src="assets/logo.png" alt="" width="42" height="42"><span>Px<span class="brand-light">AutoClicker</span></span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#features" data-en="Features">Fonctionnalités</a><a href="#download" data-en="Download">Téléchargement</a><a href="#guide" data-en="Help">Guide</a>
+    </nav>
+    <div class="nav-right"><button class="lang" id="language" type="button" aria-label="Switch to English">EN <span>↗</span></button><a class="btn small" href="#download" data-en="Get Px">Obtenir Px</a></div>
+  </div></header>
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="version"><span class="live-dot"></span><span>PROFESSIONAL EDITION</span><span class="version-num" data-version>7.0.1</span></div>
+        <h1 data-en="Automate clicks. Stay in control.">Automatise tes clics.<br>Garde le <em>contrôle.</em></h1>
+        <p class="lead" data-en="A powerful, precise Windows autoclicker with customizable profiles, macros and a floating control panel. Made for your desktop.">Un autoclicker Windows précis, personnalisable et intuitif. Clic enfoncé, macros et profils réunis dans une seule interface.</p>
+        <div class="hero-actions"><a class="btn primary" href="#download"><span class="download-symbol">↓</span><span data-en="Download for Windows">Télécharger pour Windows</span></a><a class="btn outlined" href="#features" data-en="Explore features">Découvrir les fonctions <span>↗</span></a></div>
+        <div class="facts"><span><i></i> Windows 10 / 11</span><span><i></i> <span data-en="Free">Gratuit</span></span><span><i></i> FR / EN</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-backdrop"></div>
+        <figure class="desktop"><img src="assets/desktop.webp" alt="Capture réelle de l’interface PxAutoClicker V7 en thème violet" width="1283" height="790"></figure>
+        <figure class="mini"><img src="assets/mini.webp" alt="Capture réelle de la mini-interface flottante" width="341" height="263"></figure>
+      </div>
+    </section>
+    <section class="feature-section" id="features"><div class="wrap">
+      <div class="section-head"><div><p class="kicker" data-en="YOUR TOOLKIT">TES OUTILS</p><h2 data-en="More than an autoclicker.">Bien plus qu’un autoclick.</h2></div><p data-en="Configure your workflow and keep full control of every session.">Configure tes automatisations, garde la main sur chaque session.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><div class="icon" aria-hidden="true">⌁</div><h3 data-en="Precision clicking">Clic de précision</h3><p data-en="1–20 clicks per second, random rate, fixed coordinates, single or double clicks.">1 à 20 CPS, fréquence aléatoire, coordonnées fixes, clic simple ou double.</p></article>
+        <article class="feature"><div class="icon" aria-hidden="true">◉</div><h3>Hold-to-Click</h3><p data-en="Arm the session, hold the chosen mouse button to click, release it to pause.">Arme ta session, maintiens le bouton choisi pour cliquer, relâche pour suspendre.</p></article>
+        <article class="feature"><div class="icon" aria-hidden="true">≡</div><h3 data-en="Visual macros">Macros graphiques</h3><p data-en="Record, edit and replay mouse and keyboard actions without touching JSON.">Enregistre, modifie et rejoue tes actions souris et clavier sans modifier le JSON.</p></article>
+        <article class="feature"><div class="icon" aria-hidden="true">⊙</div><h3 data-en="Visual detection">Détection visuelle</h3><p data-en="Monitor a visible desktop region for a chosen color or reference image.">Surveille une zone visible du bureau à la recherche d’une couleur ou d’une image.</p></article>
+        <article class="feature"><div class="icon" aria-hidden="true">▥</div><h3 data-en="Live statistics">Statistiques en direct</h3><p data-en="Track actual CPS, active time and session history with CSV export.">Suis tes CPS réels, ton temps actif et l’historique de tes sessions avec export CSV.</p></article>
+        <article class="feature"><div class="icon" aria-hidden="true">◈</div><h3 data-en="Your workspace">Ton espace de travail</h3><p data-en="Custom themes, saved profiles, multi-monitor support and a floating mini panel.">Thèmes personnalisables, profils, multi-écrans et panneau mini flottant.</p></article>
+      </div>
+    </div></section>
+    <section class="wrap download-section" id="download">
+      <div class="release-card">
+        <img class="release-logo" src="assets/logo.png" width="100" height="100" alt="Logo Px">
+        <div class="release-copy"><p class="kicker" data-en="LATEST VERSION">DERNIÈRE VERSION</p><h2>PxAutoClicker <span data-version>7.0.1</span></h2><p data-en="Professional Edition · Windows · French / English">Professional Edition · Windows · Français / English</p><p id="release-state" class="release-state" data-en="Installer not published yet.">Installateur pas encore publié.</p></div>
+        <div class="release-action"><button type="button" id="download-button" class="btn primary" disabled><span class="download-symbol">↓</span><span data-en="Download installer">Télécharger l'installateur</span></button><small id="download-filename">.exe · Windows</small><a id="release-link" hidden data-en="Release notes">Notes de version ↗</a></div>
+      </div>
+      <div id="integrity" class="integrity" hidden><span>SHA-256</span><code id="sha"></code><button class="lang" id="copy-hash" type="button" data-en="Copy">Copier</button><span id="copy-status" role="status"></span></div>
+      <p class="download-note" data-en="The installer is not digitally signed. Windows may display a warning; verify the origin and scan the downloaded file before installing.">L’installateur n’est pas signé numériquement. Windows peut afficher un avertissement : vérifie la provenance et analyse le fichier avant de l’installer.</p>
+    </section>
+    <section class="guide-section wrap" id="guide">
+      <div class="section-head"><div><p class="kicker" data-en="GETTING STARTED">PRISE EN MAIN</p><h2 data-en="Ready in three steps.">Prêt en trois étapes.</h2></div></div>
+      <div class="steps">
+        <article><span class="step-number">01</span><h3 data-en="Download">Télécharger</h3><p data-en="Once it is published, download the official installer from this page.">Une fois publié, récupère l’installateur depuis cette page.</p></article>
+        <article><span class="step-number">02</span><h3 data-en="Install">Installer</h3><p data-en="Run the verified installer and follow its instructions. No separate Python installation is needed.">Lance l’installateur vérifié et suis ses instructions. Python n’est pas nécessaire séparément.</p></article>
+        <article><span class="step-number">03</span><h3 data-en="Configure">Configurer</h3><p data-en="Select your CPS and shortcut. Esc is the emergency stop. Only automate where it is allowed.">Choisis tes CPS et ton raccourci. Échap arrête la session. Automatise uniquement là où c’est autorisé.</p></article>
+      </div>
+    </section>
+    <section class="history-section wrap" id="versions">
+      <div><p class="kicker" data-en="CHANGELOG">HISTORIQUE</p><h2 data-en="What's new?">Quoi de neuf ?</h2></div>
+      <div class="timeline">
+        <article><span class="timeline-version">7.0.1</span><div><h3 data-en="Mini mode polish">Finition du mode mini</h3><p data-en="Theme-matched Px logo and fixed mini-window icon.">Logo Px adapté au thème et correction de l’icône du mode mini.</p></div></article>
+        <article><span class="timeline-version">7.0.0</span><div><h3>Professional Edition</h3><p data-en="Hold-to-Click, visual macro editor, custom title bar and animated transitions.">Clic enfoncé, éditeur graphique de macros, barre de titre personnalisée et transitions.</p></div></article>
+        <article><span class="timeline-version">6.1</span><div><h3>Ultimate Classic</h3><p data-en="Refreshed navigation, themed logo and live CPS chart.">Navigation refondue, logo thématique et graphique CPS.</p></div></article>
+      </div>
+    </section>
+    <section class="faq wrap"><h2 data-en="Frequently asked questions">Questions fréquentes</h2>
+      <details><summary data-en="Does it click in the background?">Le logiciel clique-t-il en arrière-plan ?</summary><p data-en="No. PxAutoClicker generates clicks on the active desktop, at the cursor or a configured fixed position.">Non. PxAutoClicker génère des clics sur le bureau actif, à la souris ou à une position fixe configurée.</p></details>
+      <details><summary data-en="How do updates work?">Comment fonctionnent les mises à jour ?</summary><p id="updates-note" data-en="The Updates menu accepts a release manifest. Its public URL will be provided after publication.">Le menu Mises à jour accepte un manifeste de version. Son adresse publique sera disponible après publication.</p><div id="manifest-box" class="manifest" hidden><code id="manifest-url"></code><button class="lang" id="copy-manifest" type="button" data-en="Copy">Copier</button><span id="manifest-status" role="status"></span></div></details>
+      <details><summary data-en="Can I use it in multiplayer games?">Puis-je l’utiliser dans les jeux multijoueurs ?</summary><p data-en="Check the game's and server's rules first. Some prohibit autoclickers and macros.">Vérifie d’abord les règles du jeu et du serveur. Certains interdisent les autoclickers et les macros.</p></details>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand" href="#main"><img src="assets/logo.png" alt="" width="34" height="34"><span>PxAutoClicker</span></a><span>© 2026 PxAutoClicker</span><a href="#versions" data-en="Version history">Historique des versions</a><a href="#main" data-en="Back to top">Retour en haut ↑</a></div></footer>
+</body></html>
